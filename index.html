@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monika Jarosławska — Graphic Designer portfolio. Branding, key visuals, packaging, social media, and more.">
+  <meta name="theme-color" content="#F2EDE0">
+  <title>Monika Jarosławska — Graphic Designer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ── Mobile Header (visible on mobile only) ── -->
+  <header class="mobile-header" id="mobile-header" role="banner">
+    <a href="index.html" class="site-name">Monika Jarosławska</a>
+    <a href="about.html" class="nav-link">About</a>
+  </header>
+
+  <!-- ── Mobile Filter Pills (visible on mobile only) ── -->
+  <div class="mobile-filters" id="mobile-filters" role="navigation" aria-label="Filter projects">
+    <div class="filter-track">
+      <button class="pill active" data-filter="all">All</button>
+      <button class="pill" data-filter="key-visual">Key Visual</button>
+      <button class="pill" data-filter="branding">Branding</button>
+      <button class="pill" data-filter="social-media">Social Media</button>
+      <button class="pill" data-filter="websites">Websites</button>
+      <button class="pill" data-filter="printing">DTP</button>
+      <button class="pill" data-filter="packaging">Packaging</button>
+      <button class="pill" data-filter="photography">Photography</button>
+    </div>
+  </div>
+
+  <!-- ── Page Layout ── -->
+  <div class="layout">
+
+    <!-- Sidebar (desktop only) -->
+    <aside class="sidebar" id="sidebar" role="complementary" aria-label="Portfolio navigation">
+      <div class="sidebar-inner">
+
+        <div class="sidebar-top">
+          <a href="index.html" class="sidebar-name">
+            Monika<br>Jarosławska
+          </a>
+          <p class="sidebar-tagline">Graphic Designer</p>
+        </div>
+
+        <div class="sidebar-divider"></div>
+
+        <nav class="sidebar-nav" aria-label="Filter categories">
+          <button class="sidebar-filter active" data-filter="all">All</button>
+          <button class="sidebar-filter" data-filter="key-visual">Key Visual</button>
+          <button class="sidebar-filter" data-filter="branding">Branding</button>
+          <button class="sidebar-filter" data-filter="social-media">Social Media</button>
+          <button class="sidebar-filter" data-filter="websites">Websites</button>
+          <button class="sidebar-filter" data-filter="printing">DTP</button>
+          <button class="sidebar-filter" data-filter="packaging">Packaging</button>
+          <button class="sidebar-filter" data-filter="photography">Photography</button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-bottom">
+          <div class="sidebar-social" aria-label="Social media links">
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/monika-jaros%C5%82awska-1b77671a2/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/rollerinhand/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+              </svg>
+            </a>
+            <!-- Etsy -->
+            <a href="https://www.etsy.com/pl/shop/rollerinhand/" target="_blank" rel="noopener noreferrer" aria-label="Etsy">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.194 8.406H7.346c-.09.537-.18 1.344-.18 1.971h1.758c0 .268 0 .98-.09 1.255H7.166c-.09.98-.09 2.235-.18 3.037-.272 2.325-.813 3.037-2.571 3.037a6.2 6.2 0 0 1-1.397-.18l.09-1.435s.542.09.9.09c.724 0 .9-.45.99-1.345l.181-3.204H3.723c0-.274.09-.98.18-1.255h1.397c.09-.628.09-1.435.27-2.058C5.932 6.52 7.06 5.63 9.012 5.63c.543 0 1.156.09 1.52.27l-.45 1.345s-.449-.18-.888-.18c-.724 0-1.086.449-1.086 1.34zm4.05 4.74h2.84c0 .18-.27 1.255-.27 1.344H11.39c.09-2.504.09-3.037.09-5.542h4.472c0 .18-.18 1.165-.18 1.345h-2.66l-.09 1.435h2.482c0 .18-.18 1.076-.18 1.344h-2.302l.18.074zm5.27 1.344c.09 0 .722-.18 1.265-.45l.18 1.435c-.451.18-1.265.36-1.987.36-2.12 0-2.93-1.255-2.93-3.847 0-2.504 1.176-4.11 3.216-4.11.633 0 1.265.18 1.626.45l-.45 1.345c-.36-.18-.722-.27-1.083-.27-1.086 0-1.627.9-1.627 2.685 0 1.705.45 2.325 1.175 2.325l.614.077z"/>
+              </svg>
+            </a>
+          </div>
+
+          <a href="about.html" class="sidebar-about-link">About</a>
+          <p class="sidebar-copy">© 2025 Monika Jarosławska</p>
+        </div>
+
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content" role="main">
+      <div class="portfolio-grid" id="portfolio-grid" aria-label="Portfolio projects">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </main>
+
+  </div><!-- /.layout -->
+
+  <!-- ── Project Modal ── -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-heading">
+
+    <div class="modal-inner">
+
+      <button class="modal-close" id="modal-close" aria-label="Close project">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="18" y1="6"  x2="6"  y2="18"/>
+          <line x1="6"  y1="6"  x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="modal-layout">
+
+        <!-- Hero image (morphs from card via View Transition API) -->
+        <div class="modal-hero">
+          <img
+            class="modal-hero-img"
+            id="modal-hero-img"
+            src=""
+            alt=""
+            decoding="async"
+          >
+        </div>
+
+        <!-- Project details -->
+        <div class="modal-body" id="modal-body">
+          <!-- Populated by JS -->
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>
